@@ -17,9 +17,7 @@ def get_budget_plan(response_data):
 
     for di in category_summary:
         category_summary_text +=f".{di.get("category")} : ₹ {di.get("total")}\n"
-
     print(category_summary_text)
-
     prompt = f"""
                 Act as an expert financial advisor specializing in family budgeting and personal finance in Kerala, India.
 
@@ -36,7 +34,7 @@ def get_budget_plan(response_data):
 
         # Step 4: Call Gemini 2.5 Flash
     response = client.models.generate_content(
-            model="gemini-3.8-flash",
+            model="gemini-3.5-flash-lite",
             contents=prompt
         )
 

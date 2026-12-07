@@ -13,11 +13,7 @@ from spending.permissions import IsOwner
 from spending.ai_service import get_budget_plan
 
 from datetime import datetime
-
-
-
 # Create your views here.
-
 class SignUpView(APIView):
     def post(self,request):
         form_data = request.data

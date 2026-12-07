@@ -1,0 +1,35 @@
+
+
+Webfundamentals
+
+* client server architecture
+* http
+* RESTFULL API
+* API
+* http_methods 
+* http_status_code
+    - 1xx => informational
+    - 2xx => succes
+    - 3xx => redirect
+    - 4xx => client side error
+    - 5xx => server error
+
+Django
+
+    * architecture  MVT (ModelViewTemplate)
+    * how we can create models
+    * Diffrnce bw makemigrations and migrate
+    * management commands
+    * csrf_exempt
+    * method_decorators
+    * ORM query
+    * django.contrib.auth.models  User
+
+DRF (DJANGO REST FRAMEWORK)
+
+    * serializer(Serializer,ModelSerializer)
+    * diffrnce bw serializer and model serializer
+    * authentication
+    * permisssion
+    * custom permisssion
+    
